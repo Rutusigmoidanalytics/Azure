@@ -2,7 +2,7 @@ trigger:
 - master
 
 pool:
-  name: agent-pool  # Your self-hosted Linux agent pool
+  name: Rutu
 
 steps:
 # Step 1: Detect JDK 11 and set JAVA_HOME_11_X64 safely
